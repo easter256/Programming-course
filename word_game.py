@@ -1,9 +1,9 @@
 #I imported random words from a library[but it is more harder to guess]
 
 # Get a random word from a Library
-from random_word import RandomWords
+import random
 
-word = RandomWords()
+word = random.randomwords()
 
 print()
 print("Welcome to the word guessing game! ")
